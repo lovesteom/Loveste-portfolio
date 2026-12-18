@@ -30,6 +30,7 @@ import {
 } from "@/data/portfolio";
 import { ProjectCard } from "@/components/ProjectCard";
 import { PreFooterCta } from "@/components/PreFooterCta";
+import { MidPageCta } from "@/components/MidPageCta";
 import { FaqJsonLd } from "@/components/JsonLd";
 
 const SERVICE_ICONS = [Layers, Code2, Smartphone, Gauge];
@@ -329,6 +330,20 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* MID-PAGE CTA #1 */}
+      <MidPageCta
+        variant="warm"
+        sectionBg="white"
+        title={{
+          fr: "Vous avez un projet web, SaaS ou mobile en tête ?",
+          en: "Have a web, SaaS, or mobile project in mind?",
+        }}
+        description={{
+          fr: "Recevez un cadrage technique clair et un devis réaliste sous 24 à 48h pour passer rapidement à l'action.",
+          en: "Get a clear technical scope and realistic estimate within 24–48 hours to move forward quickly.",
+        }}
+      />
+
       {/* 6. COURSERA CERTIFICATIONS (Yoann Uzan Accreditations layout) */}
       <section className="bg-[#faf9f6] py-16 md:py-22">
         <div className="mx-auto max-w-[1140px] px-5 md:px-8">
@@ -421,6 +436,21 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* MID-PAGE CTA #2 */}
+      <MidPageCta
+        variant="dark"
+        sectionBg="white"
+        kicker={{ fr: "Passez à la vitesse supérieure", en: "Scale your digital product" }}
+        title={{
+          fr: "Travaillons ensemble pour transformer votre idée en produit rentable",
+          en: "Let's work together to turn your idea into a high-performing product",
+        }}
+        description={{
+          fr: "Site WordPress, boutique WooCommerce, plateforme SaaS Next.js ou app mobile : un interlocuteur unique du design au SEO.",
+          en: "WordPress site, WooCommerce store, Next.js SaaS, or mobile app: one dedicated expert from UI to SEO.",
+        }}
+      />
 
       {/* 8. WORDPRESS PLUGINS */}
       <section className="bg-[#faf9f6] py-16 md:py-22">

@@ -2,7 +2,7 @@
 
 import { useParams } from "next/navigation";
 import Link from "next/link";
-import { ArrowLeft, ChevronRight } from "lucide-react";
+import { ArrowLeft, ChevronRight, ArrowRight, Calendar } from "lucide-react";
 import { useLang } from "@/context/LanguageContext";
 import { BLOG_ARTICLES, PROFILE, t } from "@/data/portfolio";
 import { PreFooterCta } from "@/components/PreFooterCta";
@@ -83,6 +83,38 @@ export default function BlogArticlePage() {
                 </p>
               </section>
             ))}
+          </div>
+
+          {/* Inline Article CTA */}
+          <div className="mt-12 rounded-[12px] border border-[#27272a] bg-[#09090b] p-7 text-white sm:p-8">
+            <span className="inline-block border-b-2 border-dotted border-[#f59e0b] pb-0.5 font-[family-name:var(--font-outfit)] text-xs font-bold uppercase tracking-[0.08em] text-[#f59e0b]">
+              {lang === "fr" ? "Travaillons ensemble" : "Let's work together"}
+            </span>
+            <h3 className="mt-2.5 text-xl font-bold text-white sm:text-2xl">
+              {lang === "fr"
+                ? "Besoin d'un expert pour appliquer ces recommandations ?"
+                : "Need an expert to implement these best practices?"}
+            </h3>
+            <p className="mt-2 text-sm text-[#d4d4d8]">
+              {lang === "fr"
+                ? "Échangeons sur votre site WordPress, votre SaaS Next.js, votre app mobile ou votre stratégie SEO."
+                : "Let's discuss your WordPress site, Next.js SaaS, mobile app, or technical SEO strategy."}
+            </p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <Link href="/contact" className="yu-btn-primary">
+                <span>{lang === "fr" ? "Travaillons ensemble" : "Let's work together"}</span>
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+              <a
+                href={PROFILE.calendlyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="yu-btn-secondary"
+              >
+                <Calendar className="h-4 w-4 text-[#b45309]" />
+                <span>{lang === "fr" ? "Appel 30 min" : "30-min call"}</span>
+              </a>
+            </div>
           </div>
 
           <div className="mt-14 border-t border-[#e4e4e7] pt-10">

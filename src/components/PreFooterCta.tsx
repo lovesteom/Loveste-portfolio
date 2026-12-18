@@ -14,7 +14,7 @@ export function PreFooterCta() {
         <div className="flex flex-col items-start justify-between gap-8 rounded-[12px] border border-[#e4e4e7] bg-white p-8 shadow-[0_8px_24px_rgba(9,9,11,0.05)] md:flex-row md:items-center md:p-12">
           <div className="max-w-xl">
             <span className="section-kicker">
-              {lang === "fr" ? "Démarrons ensemble" : "Let's work together"}
+              {lang === "fr" ? "Travaillons ensemble" : "Let's work together"}
             </span>
             <h2 className="text-2xl font-bold text-[#09090b] sm:text-3xl">
               {lang === "fr" ? "Un projet ? Parlons-en." : "Have a project? Let's talk."}
