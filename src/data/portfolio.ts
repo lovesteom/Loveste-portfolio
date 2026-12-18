@@ -1352,8 +1352,8 @@ export const FAQS = [
       en: "Do you only work in Benin or with international clients as well?",
     },
     a: {
-      fr: "Basé à Cotonou (Bénin), j'accompagne des clients partout dans le monde (France, Europe, Afrique francophone, Amérique du Nord), en direct ou via ComeUp, Codeur.com et Upwork.",
-      en: "Based in Cotonou (Benin), I collaborate with clients worldwide (France, Europe, Francophone Africa, North America), directly or via ComeUp, Codeur.com, and Upwork.",
+      fr: "Basé à Cotonou (Bénin), j'accompagne des clients partout dans le monde (France, Europe, Afrique francophone, Amérique du Nord), en direct ou via ComeUp et Codeur.com.",
+      en: "Based in Cotonou (Benin), I collaborate with clients worldwide (France, Europe, Francophone Africa, North America), directly or via ComeUp and Codeur.com.",
     },
   },
   {
