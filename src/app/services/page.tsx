@@ -38,8 +38,11 @@ export default function ServicesPage() {
                   <p className="mt-3 text-base text-[#52525b]">
                     {t(service.overview, lang)}
                   </p>
+                  <p className="mt-2.5 text-sm text-[#52525b]">
+                    {t(service.detailedSections[0].body, lang)}
+                  </p>
                   <ul className="mt-5 space-y-2 text-sm text-[#18181b]">
-                    {service.deliverables[lang].map((item, idx) => (
+                    {service.deliverables[lang].slice(0, 5).map((item, idx) => (
                       <li key={idx} className="flex items-start gap-2">
                         <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#b45309]" />
                         <span>{item}</span>
