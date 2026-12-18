@@ -1,0 +1,33 @@
+# Ouéziza SETANGNI — Expert Web, SaaS & Mobile (WordPress, Next.js & SEO)
+
+> Portfolio officiel d'Ouéziza Loveste Om SETANGNI (Cotonou, Bénin — interventions à l'international : France, Europe, Afrique francophone, Amérique du Nord). Plus de 9 ans d'expérience et 400+ projets livrés avec 100 % de satisfaction client.
+
+## Site principal
+- URL : https://oueziza.ouezcorp.com
+- Sitemap : https://oueziza.ouezcorp.com/sitemap.xml
+- Contact direct : lovesteom@gmail.com | +229 01 67264246 | https://calendly.com/lovesteom/30min
+
+## Expertises & Services
+- [Développement WordPress & WooCommerce](https://oueziza.ouezcorp.com/services/wordpress-woocommerce) : Sites vitrines corporate, boutiques WooCommerce multi-paiements, plugins PHP sur mesure, sécurité et refontes SEO-safe.
+- [Développement SaaS, Next.js & React](https://oueziza.ouezcorp.com/services/nextjs-react) : MVP SaaS, plateformes multi-tenant TypeScript/PostgreSQL, dashboards analytiques, abonnements Stripe, architectures Headless CMS.
+- [Développement Mobile React Native & FlutterFlow](https://oueziza.ouezcorp.com/services/mobile-react-native-flutterflow) : Applications Android & iOS, billetterie QR Code temps réel, connexion API WordPress/SaaS et publication stores.
+- [SEO Technique & Optimisation des Performances](https://oueziza.ouezcorp.com/services/seo-performance) : Audit technique, Core Web Vitals (LCP, INP, CLS), données structurées JSON-LD, GEO et vitesse mobile.
+
+## Plugins WordPress développés
+- [WooTicket Verif](https://oueziza.ouezcorp.com/plugins#woo-ticket-verif) : Billetterie WooCommerce avec génération de QR codes et tableau de bord de vérification en temps réel.
+- [IA Secure](https://oueziza.ouezcorp.com/plugins#ia-secure) : Détection des menaces WordPress par IA et blocage temps réel.
+- [WP Plongée Sous-Marine](https://oueziza.ouezcorp.com/plugins#wp-plongee) : Plugin de réservation de plongées avec gestion de créneaux et rappels automatiques.
+
+## Réalisations clés
+- [Toutes les réalisations](https://oueziza.ouezcorp.com/projets) : Capchance, Pixelvision, Om pzeus, Archis du Possible, Afrotouch-Kosmetics, E-ticket BJVERIF, Koven Agency, Egest School, Festival Nouvelle Jerusalem, SCP Martial Akakpo & Associés, EPA Campus, Lead Compta, Home in Benin.
+
+## Ressources & Blog (28 guides techniques)
+- [Blog Technique & SEO](https://oueziza.ouezcorp.com/blog) : 7 articles WordPress & WooCommerce, 7 articles SaaS/Next.js/React, 7 articles Mobile React Native/FlutterFlow, 7 articles SEO Technique & Performance.
+
+## Certifications vérifiées (Coursera)
+- IBM — Introduction to Mobile App Development
+- HKUST — Front-End Web Development with React
+- Johns Hopkins University — HTML, CSS, and Javascript for Web Developers
+- Meta — Introduction to Social Media Marketing
+- 28DIGITAL — Spécialisation Development of Secure Embedded Systems
+- University of Illinois Urbana-Champaign — Spécialisation Hands-on Internet of Things
