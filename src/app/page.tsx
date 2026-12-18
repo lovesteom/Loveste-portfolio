@@ -535,21 +535,31 @@ export default function HomePage() {
               <Link
                 key={article.slug}
                 href={`/blog/${article.slug}`}
-                className="yu-card group flex flex-col justify-between p-5"
+                className="yu-card group flex flex-col justify-between overflow-hidden"
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-semibold text-[#b45309]">
-                    <span>{t(article.category, lang)}</span>
-                    <span className="text-[#52525b]">{article.readTime}</span>
+                  <div className="aspect-[16/10] w-full overflow-hidden border-b border-[#e4e4e7] bg-[#faf9f6]">
+                    <img
+                      src={article.image}
+                      alt={t(article.title, lang)}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      loading="lazy"
+                    />
                   </div>
-                  <h3 className="mt-3 text-base font-bold text-[#09090b] group-hover:text-[#b45309]">
-                    {t(article.title, lang)}
-                  </h3>
-                  <p className="mt-2 line-clamp-3 text-xs text-[#52525b]">
-                    {t(article.excerpt, lang)}
-                  </p>
+                  <div className="p-5 pb-0">
+                    <div className="flex items-center justify-between text-xs font-semibold text-[#b45309]">
+                      <span>{t(article.category, lang)}</span>
+                      <span className="text-[#52525b]">{article.readTime}</span>
+                    </div>
+                    <h3 className="mt-2.5 text-base font-bold text-[#09090b] group-hover:text-[#b45309]">
+                      {t(article.title, lang)}
+                    </h3>
+                    <p className="mt-2 line-clamp-3 text-xs text-[#52525b]">
+                      {t(article.excerpt, lang)}
+                    </p>
+                  </div>
                 </div>
-                <div className="mt-4 flex items-center justify-between border-t border-[#e4e4e7] pt-3 text-xs text-[#52525b]">
+                <div className="mx-5 mt-4 flex items-center justify-between border-t border-[#e4e4e7] py-3.5 text-xs text-[#52525b]">
                   <span>{t(article.date, lang)}</span>
                   <span className="font-semibold text-[#b45309]">
                     {lang === "fr" ? "Lire →" : "Read →"}

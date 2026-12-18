@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { BLOG_ARTICLES, PROFILE } from "@/data/portfolio";
+import { BLOG_ARTICLES, PROFILE, SITE_URL } from "@/data/portfolio";
 
-const BASE_URL = "https://oueziza.vercel.app";
+const BASE_URL = SITE_URL;
 
 export async function generateMetadata({
   params,
@@ -16,10 +16,24 @@ export async function generateMetadata({
     description: article.excerpt.fr,
     alternates: { canonical: `/blog/${article.slug}` },
     openGraph: {
-      title: article.title.fr,
+      title: `${article.title.fr} | Ouéziza SETANGNI`,
       description: article.excerpt.fr,
       url: `${BASE_URL}/blog/${article.slug}`,
       type: "article",
+      images: [
+        {
+          url: article.image,
+          width: 1200,
+          height: 675,
+          alt: article.title.fr,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${article.title.fr} | Ouéziza SETANGNI`,
+      description: article.excerpt.fr,
+      images: [article.image],
     },
   };
 }
@@ -39,6 +53,7 @@ export default async function BlogSlugLayout({
     "@type": "Article",
     headline: article.title.fr,
     description: article.excerpt.fr,
+    image: `${BASE_URL}${article.image}`,
     url: `${BASE_URL}/blog/${article.slug}`,
     author: {
       "@type": "Person",

@@ -7,6 +7,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingActions } from "@/components/FloatingActions";
 import { GlobalJsonLd } from "@/components/JsonLd";
+import { SITE_URL } from "@/data/portfolio";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -21,7 +22,7 @@ const albertSans = Albert_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://oueziza.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Ouéziza SETANGNI | Expert Web, SaaS & Mobile • WordPress, Next.js & SEO",
     template: "%s | Ouéziza SETANGNI",
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
     "refonte site web performance",
     "Ouéziza SETANGNI",
   ],
-  authors: [{ name: "Ouéziza Loveste Om SETANGNI", url: "https://oueziza.vercel.app" }],
+  authors: [{ name: "Ouéziza Loveste Om SETANGNI", url: SITE_URL }],
   creator: "Ouéziza SETANGNI",
   alternates: {
     canonical: "./",
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     alternateLocale: "en_US",
-    url: "https://oueziza.vercel.app",
+    url: SITE_URL,
     siteName: "Ouéziza SETANGNI — Portfolio",
     title: "Ouéziza SETANGNI | Expert Web, SaaS & Mobile • WordPress, Next.js & SEO",
     description:

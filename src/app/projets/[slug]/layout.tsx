@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { PROJECTS } from "@/data/portfolio";
+import { PROJECTS, SITE_URL } from "@/data/portfolio";
 
-const BASE_URL = "https://oueziza.vercel.app";
+const BASE_URL = SITE_URL;
 
 export async function generateMetadata({
   params,

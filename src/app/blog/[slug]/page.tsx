@@ -58,6 +58,14 @@ export default function BlogArticlePage() {
             <span>{lang === "fr" ? "Retour au blog" : "Back to blog"}</span>
           </Link>
 
+          <div className="mb-8 overflow-hidden rounded-[12px] border border-[#e4e4e7] bg-[#faf9f6] shadow-[0_8px_24px_rgba(9,9,11,0.05)]">
+            <img
+              src={article.image}
+              alt={t(article.title, lang)}
+              className="aspect-[16/9] w-full object-cover"
+            />
+          </div>
+
           <p className="text-lg font-medium leading-relaxed text-[#09090b]">
             {t(article.excerpt, lang)}
           </p>
@@ -84,13 +92,23 @@ export default function BlogArticlePage() {
                 <Link
                   key={item.slug}
                   href={`/blog/${item.slug}`}
-                  className="yu-card p-5"
+                  className="yu-card group overflow-hidden"
                 >
-                  <div className="text-xs font-semibold text-[#b45309]">
-                    {t(item.category, lang)} • {item.readTime}
+                  <div className="aspect-[16/9] w-full overflow-hidden border-b border-[#e4e4e7] bg-[#faf9f6]">
+                    <img
+                      src={item.image}
+                      alt={t(item.title, lang)}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      loading="lazy"
+                    />
                   </div>
-                  <div className="mt-2 font-[family-name:var(--font-outfit)] text-base font-bold text-[#09090b]">
-                    {t(item.title, lang)}
+                  <div className="p-5">
+                    <div className="text-xs font-semibold text-[#b45309]">
+                      {t(item.category, lang)} • {item.readTime}
+                    </div>
+                    <div className="mt-2 font-[family-name:var(--font-outfit)] text-base font-bold text-[#09090b] group-hover:text-[#b45309]">
+                      {t(item.title, lang)}
+                    </div>
                   </div>
                 </Link>
               ))}

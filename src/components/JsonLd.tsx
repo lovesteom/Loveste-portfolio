@@ -1,6 +1,6 @@
-import { CERTIFICATIONS, FAQS, PROFILE } from "@/data/portfolio";
+import { CERTIFICATIONS, FAQS, PROFILE, SITE_URL } from "@/data/portfolio";
 
-const BASE_URL = "https://oueziza.vercel.app";
+const BASE_URL = SITE_URL;
 
 export function GlobalJsonLd() {
   const personAndService = {

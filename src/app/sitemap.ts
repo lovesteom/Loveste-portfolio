@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
-import { BLOG_ARTICLES, PROJECTS, SERVICES } from "@/data/portfolio";
+import { BLOG_ARTICLES, PROJECTS, SERVICES, SITE_URL } from "@/data/portfolio";
 
-const BASE_URL = "https://oueziza.vercel.app";
+const BASE_URL = SITE_URL;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

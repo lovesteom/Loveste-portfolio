@@ -78,33 +78,46 @@ export default function BlogPage() {
             {filtered.map((article) => (
               <article
                 key={article.slug}
-                className="yu-card flex flex-col justify-between p-7"
+                className="yu-card group flex flex-col justify-between overflow-hidden"
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-semibold">
-                    <span className="rounded-[6px] border border-[#fde68a] bg-[#fffbeb] px-3 py-1 text-[#b45309]">
-                      {t(article.category, lang)}
-                    </span>
-                    <span className="text-[#52525b]">
-                      {t(article.date, lang)} • {article.readTime}
-                    </span>
+                  <Link
+                    href={`/blog/${article.slug}`}
+                    className="block aspect-[16/9] w-full overflow-hidden border-b border-[#e4e4e7] bg-[#faf9f6]"
+                  >
+                    <img
+                      src={article.image}
+                      alt={t(article.title, lang)}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      loading="lazy"
+                    />
+                  </Link>
+                  <div className="p-7 pb-0">
+                    <div className="flex items-center justify-between text-xs font-semibold">
+                      <span className="rounded-[6px] border border-[#fde68a] bg-[#fffbeb] px-3 py-1 text-[#b45309]">
+                        {t(article.category, lang)}
+                      </span>
+                      <span className="text-[#52525b]">
+                        {t(article.date, lang)} • {article.readTime}
+                      </span>
+                    </div>
+
+                    <h2 className="mt-4 text-xl font-bold text-[#09090b]">
+                      <Link
+                        href={`/blog/${article.slug}`}
+                        className="hover:text-[#b45309]"
+                      >
+                        {t(article.title, lang)}
+                      </Link>
+                    </h2>
+
+                    <p className="mt-2.5 text-sm text-[#52525b]">
+                      {t(article.excerpt, lang)}
+                    </p>
                   </div>
-
-                  <h2 className="mt-4 text-xl font-bold text-[#09090b]">
-                    <Link
-                      href={`/blog/${article.slug}`}
-                      className="hover:text-[#b45309]"
-                    >
-                      {t(article.title, lang)}
-                    </Link>
-                  </h2>
-
-                  <p className="mt-2.5 text-sm text-[#52525b]">
-                    {t(article.excerpt, lang)}
-                  </p>
                 </div>
 
-                <div className="mt-6 border-t border-[#e4e4e7] pt-4">
+                <div className="mx-7 mt-6 border-t border-[#e4e4e7] py-5">
                   <Link
                     href={`/blog/${article.slug}`}
                     className="yu-btn-primary yu-btn-sm"

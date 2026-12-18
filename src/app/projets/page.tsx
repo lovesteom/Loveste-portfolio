@@ -38,6 +38,17 @@ export default function ProjectsPage() {
 
       <section className="bg-white py-14 md:py-20">
         <div className="mx-auto max-w-[1200px] px-5 md:px-8">
+          <div className="mb-6">
+            <span className="section-kicker">
+              {lang === "fr" ? "Portfolio" : "Portfolio"}
+            </span>
+            <h2 className="text-2xl font-bold text-[#09090b] sm:text-3xl">
+              {lang === "fr"
+                ? "Projets WordPress, SaaS, E-commerce et Mobile livrés"
+                : "Delivered WordPress, SaaS, E-commerce & Mobile Projects"}
+            </h2>
+          </div>
+
           <div className="flex flex-wrap items-center gap-2.5">
             {categories.map((cat) => (
               <button

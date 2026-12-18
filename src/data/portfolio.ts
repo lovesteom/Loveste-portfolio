@@ -1,5 +1,7 @@
 import { Lang } from "@/context/LanguageContext";
 
+export const SITE_URL = "https://oueziza.ouezcorp.com";
+
 export interface LocalizedText {
   fr: string;
   en: string;
@@ -61,6 +63,7 @@ export interface BlogArticle {
   categorySlug: string;
   date: LocalizedText;
   readTime: string;
+  image: string;
   excerpt: LocalizedText;
   sections: {
     heading: LocalizedText;
@@ -1178,46 +1181,57 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: "meilleures-pratiques-seo",
     title: {
-      fr: "Les meilleures pratiques SEO pour performer durablement",
-      en: "SEO Best Practices for Sustainable Organic Growth",
+      fr: "Les meilleures pratiques SEO pour attirer des clients sans publicité",
+      en: "SEO Best Practices to Attract Clients Organically",
     },
     category: { fr: "SEO", en: "SEO" },
     categorySlug: "seo",
     date: { fr: "20 Janvier 2024", en: "January 20, 2024" },
-    readTime: "5 min",
+    readTime: "6 min",
+    image: "/images/blog-seo.jpg",
     excerpt: {
-      fr: "Découvrez les stratégies SEO essentielles pour améliorer votre visibilité en ligne et attirer des clients qualifiés.",
-      en: "Discover the essential SEO strategies to boost your online visibility and attract qualified leads.",
+      fr: "Découvrez comment structurer votre site WordPress ou Next.js, optimiser les Core Web Vitals et transformer votre trafic Google en clients qualifiés.",
+      en: "Learn how to structure your WordPress or Next.js site, optimize Core Web Vitals, and turn Google traffic into qualified clients.",
     },
     sections: [
       {
         heading: {
-          fr: "1. Soigner les Core Web Vitals et la vitesse mobile",
-          en: "1. Nail Core Web Vitals and Mobile Speed",
+          fr: "1. Maîtriser les Core Web Vitals (LCP, INP, CLS)",
+          en: "1. Master Core Web Vitals (LCP, INP, CLS)",
         },
         body: {
-          fr: "Google évalue directement l'expérience utilisateur réelle via le LCP (temps d'affichage du plus grand élément), l'INP (réactivité aux interactions) et le CLS (stabilité visuelle). Compresser vos images en WebP, différer les scripts non critiques et utiliser un cache efficace sont les premiers leviers à activer.",
-          en: "Google directly measures real-world UX through LCP, INP, and CLS. Converting assets to WebP, deferring non-critical scripts, and configuring proper caching are the fastest wins.",
+          fr: "Google mesure directement l'expérience utilisateur réelle sur mobile et desktop. Un LCP (Largest Contentful Paint) inférieur à 2,5 secondes, un INP réactif sous 200 ms et un CLS proche de zéro sont indispensables pour dépasser vos concurrents. Convertissez vos visuels en WebP/AVIF, préchargez vos polices et éliminez le JavaScript bloquant.",
+          en: "Google directly measures real-world UX on mobile and desktop. A sub-2.5s LCP, responsive INP under 200ms, and near-zero CLS are essential to outrank competitors. Serve WebP/AVIF images, preload fonts, and eliminate render-blocking JavaScript.",
         },
       },
       {
         heading: {
-          fr: "2. Structurer l'architecture sémantique",
-          en: "2. Build a Clean Semantic Architecture",
+          fr: "2. Construire une hiérarchie H1 / H2 sémantique et orientée intention",
+          en: "2. Build a Semantic H1 / H2 Hierarchy Aligned with Search Intent",
         },
         body: {
-          fr: "Une hiérarchie claire de titres (un seul H1 par page, des H2/H3 logiques), des URL courtes et descriptives ainsi qu'un maillage interne cohérent permettent aux robots d'indexation de comprendre immédiatement vos pages piliers.",
-          en: "A clear heading hierarchy (one H1 per page, logical H2/H3s), clean descriptive URLs, and purposeful internal linking help crawlers understand your core pages immediately.",
+          fr: "Chaque page doit cibler une intention de recherche précise avec un seul H1 explicite contenant votre proposition de valeur et vos mots-clés principaux, suivi de H2 structurant les bénéfices, la méthode et les réponses aux objections. Évitez les titres vagues : formulez des H2 qui répondent aux questions exactes de vos futurs clients.",
+          en: "Each page should target a clear search intent with one descriptive H1 containing your value proposition and primary keywords, followed by H2s covering benefits, process, and objections. Avoid vague headings: write H2s that mirror what your prospects actually search.",
         },
       },
       {
         heading: {
-          fr: "3. Répondre à l'intention de recherche",
-          en: "3. Match Search Intent",
+          fr: "3. Données structurées JSON-LD, maillage interne et SEO local",
+          en: "3. JSON-LD Structured Data, Internal Linking, and Local SEO",
         },
         body: {
-          fr: "Chaque page service ou article doit apporter une réponse précise et actionnable à une question réelle de vos prospects. La qualité du contenu et les données structurées (JSON-LD) renforcent votre crédibilité.",
-          en: "Every service page or article should give a concrete, actionable answer to a real prospect question. High-value content paired with JSON-LD structured data builds lasting authority.",
+          fr: "L'ajout de schémas Schema.org (ProfessionalService, Service, FAQPage, Article) aide Google et les moteurs de réponse IA à afficher des extraits enrichis et à recommander votre expertise. Reliez systématiquement vos articles de blog vers vos pages services et études de cas pour concentrer l'autorité sémantique.",
+          en: "Adding Schema.org markup (ProfessionalService, Service, FAQPage, Article) helps Google and AI answer engines surface rich results and recommend your expertise. Consistently link blog posts to your service pages and case studies to consolidate topical authority.",
+        },
+      },
+      {
+        heading: {
+          fr: "4. Suivi continu dans Google Search Console",
+          en: "4. Continuous Monitoring in Google Search Console",
+        },
+        body: {
+          fr: "Soumettez votre sitemap XML, surveillez l'indexation de vos URLs canoniques et analysez les requêtes qui génèrent des impressions sans clics : retravailler vos balises title et meta descriptions suffit souvent à doubler votre taux de clic (CTR) sans dépenser un euro en Google Ads.",
+          en: "Submit your XML sitemap, monitor canonical URL indexing, and inspect queries getting impressions without clicks: refining title tags and meta descriptions often doubles CTR without spending a cent on Google Ads.",
         },
       },
     ],
@@ -1225,36 +1239,47 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: "developper-avec-nextjs",
     title: {
-      fr: "Développer avec Next.js : avantages et bonnes pratiques",
-      en: "Building with Next.js: Benefits and Best Practices",
+      fr: "Développer un SaaS ou site web avec Next.js : architecture et SEO",
+      en: "Building a SaaS or Web App with Next.js: Architecture & SEO",
     },
     category: { fr: "Développement", en: "Development" },
     categorySlug: "developpement",
     date: { fr: "15 Janvier 2024", en: "January 15, 2024" },
     readTime: "7 min",
+    image: "/images/blog-nextjs.jpg",
     excerpt: {
-      fr: "Explorez pourquoi Next.js est devenu un framework incontournable pour les développeurs React modernes.",
-      en: "Explore why Next.js has become the go-to framework for modern React developers.",
+      fr: "Pourquoi Next.js App Router s'impose pour concevoir des plateformes SaaS rapides, scalables et nativement optimisées pour Google.",
+      en: "Why Next.js App Router is the leading choice for fast, scalable SaaS platforms with native Google SEO.",
     },
     sections: [
       {
         heading: {
-          fr: "Rendu serveur, génération statique et SEO",
-          en: "Server Rendering, Static Generation, and SEO",
+          fr: "1. Rendu serveur (SSR/SSG) et indexation instantanée",
+          en: "1. Server Rendering (SSR/SSG) and Instant Indexing",
         },
         body: {
-          fr: "Contrairement à une SPA React classique qui livre une page vide avant l'exécution du JavaScript, Next.js génère du HTML complet côté serveur ou au build. Résultat : un affichage quasi instantané et un référencement naturel optimal.",
-          en: "Unlike a classic React SPA that ships an empty shell before JavaScript executes, Next.js delivers complete HTML from the server or at build time—yielding instant paint and rock-solid SEO.",
+          fr: "Contrairement à une application React SPA classique qui livre une page vide avant l'exécution du JavaScript, Next.js génère du HTML complet côté serveur ou au build. Les robots de Google lisent immédiatement vos H1, H2, métadonnées et contenus sans délai de rendu.",
+          en: "Unlike a traditional React SPA that ships an empty shell before JavaScript runs, Next.js delivers complete HTML from the server or at build time. Googlebot reads your H1, H2s, metadata, and copy immediately.",
         },
       },
       {
         heading: {
-          fr: "App Router et Server Components",
-          en: "App Router and Server Components",
+          fr: "2. App Router, Server Components et performance SaaS",
+          en: "2. App Router, Server Components, and SaaS Performance",
         },
         body: {
-          fr: "En séparant les Server Components des Client Components interactifs, on réduit drastiquement la quantité de JavaScript envoyée au navigateur tout en gardant une expérience utilisateur fluide.",
-          en: "Separating Server Components from interactive Client Components dramatically cuts the JavaScript bundle sent to the browser while preserving rich interactivity.",
+          fr: "En isolant la logique interactive dans des Client Components ciblés tout en gardant le rendu structurel côté serveur, on réduit drastiquement le poids du bundle envoyé au navigateur. Votre dashboard SaaS reste fluide même sur connexion mobile contrainte.",
+          en: "By isolating interactivity into focused Client Components while keeping structural rendering on the server, bundle sizes shrink dramatically—keeping your SaaS dashboard snappy even on constrained mobile networks.",
+        },
+      },
+      {
+        heading: {
+          fr: "3. Sécurité, API Routes et scalabilité TypeScript",
+          en: "3. Security, API Routes, and TypeScript Scalability",
+        },
+        body: {
+          fr: "Couplé à TypeScript, Next.js permet de bâtir des plateformes multi-utilisateurs robustes : authentification sécurisée, webhooks de paiement Stripe, génération dynamique de sitemaps et déploiement global sur Vercel en quelques secondes.",
+          en: "Paired with TypeScript, Next.js powers robust multi-tenant platforms: secure authentication, Stripe billing webhooks, dynamic sitemaps, and global edge deployment on Vercel in seconds.",
         },
       },
     ],
@@ -1262,36 +1287,47 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: "wordpress-vs-headless-cms",
     title: {
-      fr: "WordPress vs Headless CMS : quel choix pour votre projet ?",
-      en: "WordPress vs Headless CMS: Which One Fits Your Project?",
+      fr: "WordPress classique vs Headless CMS : quel choix pour votre croissance ?",
+      en: "Classic WordPress vs Headless CMS: Which One Drives Growth?",
     },
     category: { fr: "WordPress", en: "WordPress" },
     categorySlug: "wordpress",
     date: { fr: "10 Janvier 2024", en: "January 10, 2024" },
     readTime: "6 min",
+    image: "/images/blog-wordpress.jpg",
     excerpt: {
-      fr: "Analysez les avantages et inconvénients de WordPress classique et des architectures headless pour votre prochain site.",
-      en: "Compare classic WordPress and headless architectures to choose the right stack for your next web project.",
+      fr: "Comparatif concret entre WordPress traditionnel, WooCommerce et une architecture Headless (WordPress API + Next.js) selon votre budget et vos objectifs.",
+      en: "A practical comparison between classic WordPress, WooCommerce, and Headless WordPress + Next.js based on budget and goals.",
     },
     sections: [
       {
         heading: {
-          fr: "Quand choisir WordPress classique",
-          en: "When Classic WordPress Wins",
+          fr: "1. Quand privilégier WordPress & WooCommerce classiques",
+          en: "1. When Classic WordPress & WooCommerce Win",
         },
         body: {
-          fr: "Pour un site vitrine, un blog éditorial ou une boutique WooCommerce avec un budget maîtrisé et un besoin d'autonomie rapide des équipes marketing, WordPress reste imbattable grâce à son écosystème mature.",
-          en: "For showcase sites, editorial blogs, or WooCommerce stores with a focused budget and teams needing immediate publishing autonomy, classic WordPress remains unmatched.",
+          fr: "Pour un site vitrine corporate, un portail de génération de leads ou une boutique e-commerce WooCommerce devant être lancée rapidement avec une autonomie éditoriale totale, WordPress classique reste imbattable. Un thème propre et bien optimisé atteint facilement 90+ sur PageSpeed Insights.",
+          en: "For a corporate showcase, lead-gen portal, or WooCommerce store needing fast launch and full editorial autonomy, classic WordPress remains unbeatable. A lean, well-tuned theme easily scores 90+ on PageSpeed Insights.",
         },
       },
       {
         heading: {
-          fr: "Quand passer au Headless (WordPress API + Next.js)",
-          en: "When to Go Headless (WordPress API + Next.js)",
+          fr: "2. Quand passer au Headless (WordPress + Next.js)",
+          en: "2. When to Choose Headless (WordPress + Next.js)",
         },
         body: {
-          fr: "Si vous devez diffuser le même contenu vers un site ultra-rapide, une application mobile React Native et des portails partenaires, découpler le back-office WordPress d'un front Next.js offre une flexibilité totale.",
-          en: "When you need to distribute the same content across an ultra-fast web app, a React Native mobile app, and partner portals, decoupling WordPress behind Next.js provides total flexibility.",
+          fr: "Si votre entreprise diffuse ses contenus simultanément sur un site web ultra-rapide, une application mobile React Native et un espace client SaaS, découpler le back-office WordPress via REST/GraphQL derrière un front Next.js offre une liberté totale d'interface et de sécurité.",
+          en: "When your business distributes content across an ultra-fast web app, a React Native mobile app, and a SaaS portal, decoupling WordPress via REST/GraphQL behind a Next.js frontend unlocks total UI and security flexibility.",
+        },
+      },
+      {
+        heading: {
+          fr: "3. Coût de maintenance et retour sur investissement",
+          en: "3. Maintenance Cost and ROI",
+        },
+        body: {
+          fr: "Le meilleur choix technique est celui qui sert votre rentabilité : un WordPress bien architecturé évite la sur-ingénierie pour 80 % des PME, tandis que le Headless ou le Full Next.js devient stratégique dès que l'expérience applicative sur mesure est au cœur du produit.",
+          en: "The best architecture is the one serving your ROI: a clean WordPress build avoids over-engineering for 80% of SMBs, while Headless or pure Next.js shines when custom application UX is core to the product.",
         },
       },
     ],
@@ -1299,36 +1335,47 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: "optimiser-performances-mobile",
     title: {
-      fr: "Optimiser les performances mobile : guide complet",
-      en: "Optimizing Mobile Web Performance: A Practical Guide",
+      fr: "Optimiser les performances mobile : guide complet pour convertir plus",
+      en: "Optimizing Mobile Performance: Complete Guide to Higher Conversions",
     },
     category: { fr: "Performance", en: "Performance" },
     categorySlug: "performance",
     date: { fr: "5 Janvier 2024", en: "January 5, 2024" },
     readTime: "8 min",
+    image: "/images/blog-mobile.jpg",
     excerpt: {
-      fr: "Apprenez comment améliorer la vitesse de votre site mobile et offrir une expérience utilisateur irréprochable.",
-      en: "Learn how to speed up your mobile site and deliver a frictionless user experience.",
+      fr: "Plus de 70 % de vos visiteurs arrivent sur mobile : découvrez les techniques concrètes pour passer sous les 2 secondes de chargement.",
+      en: "Over 70% of your visitors arrive on mobile: discover concrete techniques to load under 2 seconds.",
     },
     sections: [
       {
         heading: {
-          fr: "Pourquoi la barre des 3 secondes est décisive",
-          en: "Why the 3-Second Threshold Matters",
+          fr: "1. Pourquoi la barre des 3 secondes est critique sur mobile",
+          en: "1. Why the 3-Second Threshold Is Critical on Mobile",
         },
         body: {
-          fr: "Sur connexion 4G ou réseau mobile contraint, plus de la moitié des visiteurs quittent une page qui met plus de 3 secondes à s'afficher. Optimiser le poids des médias, les polices web et le temps de réponse serveur (TTFB) a un impact direct sur vos ventes.",
-          en: "On cellular connections, over half of visitors abandon pages taking longer than 3 seconds to load. Optimizing media weight, web fonts, and server TTFB directly lifts conversions.",
+          fr: "Sur réseau 4G ou connexion mobile variable, plus de la moitié des utilisateurs abandonnent une page qui tarde à s'afficher. Comme Google indexe désormais en priorité la version mobile (Mobile-First Indexing), la lenteur pénalise à la fois votre positionnement SEO et votre chiffre d'affaires.",
+          en: "On cellular connections, over half of users abandon slow-loading pages. Because Google uses Mobile-First Indexing, mobile sluggishness hurts both your SEO rankings and your bottom line.",
         },
       },
       {
         heading: {
-          fr: "Checklist rapide d'optimisation",
-          en: "Quick Optimization Checklist",
+          fr: "2. Optimisation des médias, polices et scripts tiers",
+          en: "2. Optimizing Media, Fonts, and Third-Party Scripts",
         },
         body: {
-          fr: "1) Servir des images dimensionnées en WebP/AVIF. 2) Limiter les polices et activer font-display: swap. 3) Supprimer les extensions et scripts tiers inutilisés. 4) Tester régulièrement avec PageSpeed Insights et Lighthouse.",
-          en: "1) Serve properly sized WebP/AVIF images. 2) Limit font weights and use font-display: swap. 3) Remove unused plugins and third-party scripts. 4) Audit regularly with PageSpeed Insights and Lighthouse.",
+          fr: "Servez des images dimensionnées au format WebP avec lazy-loading sous la ligne de flottaison, limitez le nombre de graisses de polices web et auditez vos scripts tiers (chatbots, trackers, widgets) qui bloquent souvent le thread principal.",
+          en: "Serve properly sized WebP images with below-the-fold lazy loading, trim web font weights, and audit third-party scripts (chatbots, trackers, widgets) that often block the main thread.",
+        },
+      },
+      {
+        heading: {
+          fr: "3. Plan d'action rapide pour passer au vert sur Lighthouse",
+          en: "3. Quick Action Plan to Hit Green on Lighthouse",
+        },
+        body: {
+          fr: "1) Activez la compression Brotli/Gzip et le cache HTTP. 2) Réservez les dimensions width/height des images pour supprimer le décalage de mise en page (CLS). 3) Testez chaque page clé après déploiement sur PageSpeed Insights.",
+          en: "1) Enable Brotli/Gzip compression and HTTP caching. 2) Set explicit image dimensions to eliminate layout shifts (CLS). 3) Audit every key landing page on PageSpeed Insights after each release.",
         },
       },
     ],

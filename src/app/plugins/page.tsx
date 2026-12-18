@@ -24,6 +24,17 @@ export default function PluginsPage() {
 
       <section className="bg-white py-16 md:py-22">
         <div className="mx-auto max-w-[1200px] px-5 md:px-8">
+          <div className="mb-10 max-w-2xl">
+            <span className="section-kicker">
+              {lang === "fr" ? "Extensions sur mesure" : "Custom extensions"}
+            </span>
+            <h2 className="text-2xl font-bold text-[#09090b] sm:text-3xl">
+              {lang === "fr"
+                ? "Plugins WordPress & WooCommerce prêts pour la production"
+                : "Production-ready WordPress & WooCommerce plugins"}
+            </h2>
+          </div>
+
           <div className="grid gap-8 lg:grid-cols-3">
             {PLUGINS.map((plugin) => (
               <div
