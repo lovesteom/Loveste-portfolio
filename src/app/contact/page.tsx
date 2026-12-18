@@ -126,7 +126,7 @@ export default function ContactPage() {
                   ? "Me retrouver sur les plateformes de freelance"
                   : "Find me on freelance platforms"}
               </h3>
-              <div className="mt-4 grid gap-4 sm:grid-cols-3">
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
                 {PROFILE.freelancePlatforms.map((platform) => (
                   <a
                     key={platform.name}

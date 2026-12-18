@@ -103,15 +103,6 @@ export const PROFILE = {
       },
       url: "https://www.codeur.com/-ouezizal",
     },
-    {
-      name: "Upwork",
-      logo: "/images/logo-upwork.jpg",
-      desc: {
-        fr: "Plateforme internationale de freelance",
-        en: "International freelance platform",
-      },
-      url: "https://www.upwork.com/freelancers/~013f5864e9156dec42?mp_source=share",
-    },
   ],
 };
 
