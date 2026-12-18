@@ -60,9 +60,9 @@ export const metadata: Metadata = {
       "9+ ans d'expérience, 400+ projets livrés : création de plateformes SaaS, sites WordPress, boutiques WooCommerce, apps mobiles et optimisation SEO.",
     images: [
       {
-        url: "/images/ouez-om.jpg",
-        width: 800,
-        height: 920,
+        url: "/images/og-seo.jpg",
+        width: 1200,
+        height: 675,
         alt: "Ouéziza SETANGNI — Expert Web, SaaS & Mobile",
       },
     ],
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     title: "Ouéziza SETANGNI | Expert Web, SaaS & Mobile • WordPress, Next.js & SEO",
     description:
       "Expert WordPress, SaaS (Next.js), Mobile et SEO technique. 9+ ans d'expérience, 400+ projets réalisés.",
-    images: ["/images/ouez-om.jpg"],
+    images: ["/images/og-seo.jpg"],
   },
   robots: {
     index: true,
