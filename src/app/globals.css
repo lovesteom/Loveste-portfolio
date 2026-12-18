@@ -1,26 +1,137 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --accent: #f59e0b;
+  --accent-hover: #d97706;
+  --accent-text: #b45309;
+  --accent-foreground: #09090b;
+  --contrast: #09090b;
+  --contrast-2: #18181b;
+  --base: #52525b;
+  --surface-white: #ffffff;
+  --surface-alt: #faf9f6;
+  --border-subtle: #e4e4e7;
+  --border-accent: #fcd34d;
+  --pill-bg: #fffbeb;
+  --footer-bg: #141418;
+  --subfooter-bg: #09090b;
+  --drawer-bg: #09090b;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-headline: var(--font-outfit), "Outfit", sans-serif;
+  --font-sans: var(--font-albert-sans), "Albert Sans", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    background-color: var(--surface-white);
+    color: var(--base);
+    font-family: var(--font-albert-sans), "Albert Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-outfit), "Outfit", sans-serif;
+    color: var(--contrast);
+    letter-spacing: -0.02em;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .section-kicker {
+    display: inline-block;
+    font-family: var(--font-outfit), "Outfit", sans-serif;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent-text);
+    border-bottom: 2px dotted var(--accent);
+    padding-bottom: 2px;
+    margin-bottom: 0.85rem;
+  }
+
+  .yu-card {
+    background: #ffffff;
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgb(9 9 11 / 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+
+  .yu-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgb(245 158 11 / 0.12);
+    border-color: var(--border-accent);
+  }
+
+/* Harmonized Button System */
+.yu-btn-primary,
+.yu-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.6875rem 1.375rem;
+  font-family: var(--font-outfit), "Outfit", sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.yu-btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  border: 1px solid var(--accent);
+}
+
+.yu-btn-primary:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgb(245 158 11 / 0.26);
+}
+
+.yu-btn-secondary {
+  background-color: #ffffff;
+  color: var(--contrast);
+  border: 1px solid #d4d4d8;
+}
+
+.yu-btn-secondary:hover {
+  border-color: var(--accent);
+  background-color: var(--pill-bg);
+  color: var(--contrast);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgb(9 9 11 / 0.06);
+}
+
+.yu-btn-sm {
+  min-height: 38px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+  .yu-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background-color: var(--pill-bg);
+    border: 1px solid #fde68a;
+    color: var(--contrast-2);
+    border-radius: 999px;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
 }
