@@ -37,6 +37,12 @@ const SERVICE_ICONS = [Layers, Code2, Smartphone, Gauge];
 export default function HomePage() {
   const { lang } = useLang();
   const featuredProjects = PROJECTS.filter((p) => p.featured).slice(0, 6);
+  const featuredArticles = [
+    BLOG_ARTICLES.find((a) => a.categorySlug === "wordpress"),
+    BLOG_ARTICLES.find((a) => a.categorySlug === "developpement"),
+    BLOG_ARTICLES.find((a) => a.categorySlug === "mobile"),
+    BLOG_ARTICLES.find((a) => a.categorySlug === "seo"),
+  ].filter((a): a is NonNullable<typeof a> => Boolean(a));
 
   return (
     <>
@@ -531,7 +537,7 @@ export default function HomePage() {
           </div>
 
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {BLOG_ARTICLES.map((article) => (
+            {featuredArticles.map((article) => (
               <Link
                 key={article.slug}
                 href={`/blog/${article.slug}`}

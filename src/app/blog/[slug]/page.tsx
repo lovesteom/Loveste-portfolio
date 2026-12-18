@@ -13,7 +13,9 @@ export default function BlogArticlePage() {
 
   const article =
     BLOG_ARTICLES.find((a) => a.slug === params.slug) ?? BLOG_ARTICLES[0];
-  const related = BLOG_ARTICLES.filter((a) => a.slug !== article.slug).slice(0, 2);
+  const related = BLOG_ARTICLES.filter(
+    (a) => a.categorySlug === article.categorySlug && a.slug !== article.slug
+  ).slice(0, 2);
 
   return (
     <>

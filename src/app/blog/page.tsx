@@ -14,11 +14,17 @@ export default function BlogPage() {
   const [query, setQuery] = useState("");
 
   const categories = [
-    { slug: "all", label: { fr: "Tous", en: "All" } },
-    { slug: "seo", label: { fr: "SEO", en: "SEO" } },
-    { slug: "developpement", label: { fr: "Développement", en: "Development" } },
-    { slug: "wordpress", label: { fr: "WordPress", en: "WordPress" } },
-    { slug: "performance", label: { fr: "Performance", en: "Performance" } },
+    {
+      slug: "all",
+      label: {
+        fr: `Tous (${BLOG_ARTICLES.length})`,
+        en: `All (${BLOG_ARTICLES.length})`,
+      },
+    },
+    { slug: "wordpress", label: { fr: "WordPress & WooCommerce (7)", en: "WordPress & WooCommerce (7)" } },
+    { slug: "developpement", label: { fr: "SaaS, Next.js & React (7)", en: "SaaS, Next.js & React (7)" } },
+    { slug: "mobile", label: { fr: "Mobile (React Native / Flutter) (7)", en: "Mobile (React Native / Flutter) (7)" } },
+    { slug: "seo", label: { fr: "SEO & Performance (7)", en: "SEO & Performance (7)" } },
   ];
 
   const filtered = BLOG_ARTICLES.filter((article) => {
