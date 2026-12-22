@@ -13,6 +13,9 @@ export default function BlogPage() {
   const [selectedCat, setSelectedCat] = useState<string>("all");
   const [query, setQuery] = useState("");
 
+  const countBy = (slug: string) =>
+    BLOG_ARTICLES.filter((a) => a.categorySlug === slug).length;
+
   const categories = [
     {
       slug: "all",
@@ -21,10 +24,34 @@ export default function BlogPage() {
         en: `All (${BLOG_ARTICLES.length})`,
       },
     },
-    { slug: "wordpress", label: { fr: "WordPress & WooCommerce (7)", en: "WordPress & WooCommerce (7)" } },
-    { slug: "developpement", label: { fr: "SaaS, Next.js & React (7)", en: "SaaS, Next.js & React (7)" } },
-    { slug: "mobile", label: { fr: "Mobile (React Native / Flutter) (7)", en: "Mobile (React Native / Flutter) (7)" } },
-    { slug: "seo", label: { fr: "SEO & Performance (7)", en: "SEO & Performance (7)" } },
+    {
+      slug: "wordpress",
+      label: {
+        fr: `WordPress & WooCommerce (${countBy("wordpress")})`,
+        en: `WordPress & WooCommerce (${countBy("wordpress")})`,
+      },
+    },
+    {
+      slug: "developpement",
+      label: {
+        fr: `SaaS, Next.js & React (${countBy("developpement")})`,
+        en: `SaaS, Next.js & React (${countBy("developpement")})`,
+      },
+    },
+    {
+      slug: "mobile",
+      label: {
+        fr: `Mobile (React Native / Flutter) (${countBy("mobile")})`,
+        en: `Mobile (React Native / Flutter) (${countBy("mobile")})`,
+      },
+    },
+    {
+      slug: "seo",
+      label: {
+        fr: `SEO & Performance (${countBy("seo")})`,
+        en: `SEO & Performance (${countBy("seo")})`,
+      },
+    },
   ];
 
   const filtered = BLOG_ARTICLES.filter((article) => {

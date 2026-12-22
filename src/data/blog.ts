@@ -867,8 +867,66 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   },
 
   // ==========================================
-  // 4. SEO TECHNIQUE & PERFORMANCE (7 ARTICLES)
+  // 4. SEO TECHNIQUE & PERFORMANCE (8 ARTICLES)
   // ==========================================
+  {
+    slug: "pourquoi-votre-site-ne-genere-pas-de-clients",
+    title: {
+      fr: "Pourquoi votre site web ne génère pas de clients (et comment le corriger)",
+      en: "Why Your Website Isn't Generating Clients (and How to Fix It)",
+    },
+    category: { fr: "SEO & Performance", en: "SEO & Performance" },
+    categorySlug: "seo",
+    date: { fr: "22 Décembre 2026", en: "December 22, 2026" },
+    readTime: "7 min",
+    image: "/images/blog-seo.jpg",
+    excerpt: {
+      fr: "Un site esthétique ne suffit plus : découvrez les 4 blocages qui font fuir vos prospects et la méthode pour transformer votre site en véritable apporteur d'affaires.",
+      en: "A pretty website isn't enough: discover the 4 blockers driving prospects away and how to turn your site into a lead-generation engine.",
+    },
+    sections: [
+      {
+        heading: {
+          fr: "1. Une proposition de valeur floue dès les 5 premières secondes",
+          en: "1. An Unclear Value Proposition in the First 5 Seconds",
+        },
+        body: {
+          fr: "Si un visiteur ne comprend pas immédiatement ce que vous vendez, pour qui et quel résultat concret vous apportez, il ferme l'onglet. Remplacez les slogans génériques par un titre H1 orienté bénéfice client et un bouton d'action visible sans scroller.",
+          en: "If a visitor doesn't immediately grasp what you offer, who it's for, and the concrete outcome, they bounce. Replace vague slogans with a benefit-driven H1 and an above-the-fold CTA.",
+        },
+      },
+      {
+        heading: {
+          fr: "2. Des pages lentes sur mobile qui tuent la conversion",
+          en: "2. Slow Mobile Pages That Kill Conversions",
+        },
+        body: {
+          fr: "Plus de 70 % de vos prospects consultent votre site depuis leur smartphone. Au-delà de 3 secondes de chargement, le taux de rebond explose et Google rétrograde votre visibilité. Compresser les images en WebP, nettoyer les scripts et optimiser les Core Web Vitals est prioritaire.",
+          en: "Over 70% of prospects browse on mobile. Beyond a 3-second load time, bounce rates spike and Google lowers your visibility. WebP compression, script pruning, and Core Web Vitals tuning come first.",
+        },
+      },
+      {
+        heading: {
+          fr: "3. L'absence de preuves concrètes et de tunnels de prise de contact",
+          en: "3. Missing Social Proof and Frictionless Contact Paths",
+        },
+        body: {
+          fr: "Vos futurs clients veulent être rassurés avant de vous contacter : affichez des réalisations réelles, vos chiffres clés, des avis vérifiés et des points d'entrée directs (WhatsApp, appel découverte Calendly 30 min, e-mail) à chaque étape du parcours.",
+          en: "Prospects need reassurance before reaching out: showcase real case studies, key metrics, verified reviews, and direct entry points (WhatsApp, 30-min Calendly discovery call, email) throughout the page.",
+        },
+      },
+      {
+        heading: {
+          fr: "4. Un SEO technique inexistant qui vous rend dépendant de la pub",
+          en: "4. Missing Technical SEO Keeping You Dependent on Ads",
+        },
+        body: {
+          fr: "Sans balises H1/H2 structurées, sans données structurées JSON-LD et sans articles répondant aux questions de vos clients, vous n'apparaissez pas sur Google ni dans les moteurs IA. Un maillage interne solide entre pages services et guides pratiques vous apporte des leads qualifiés en continu.",
+          en: "Without structured H1/H2s, JSON-LD schema, and intent-driven guides, you stay invisible on Google and AI search. Strong internal linking between service pages and guides brings qualified leads continuously.",
+        },
+      },
+    ],
+  },
   {
     slug: "meilleures-pratiques-seo",
     title: {
